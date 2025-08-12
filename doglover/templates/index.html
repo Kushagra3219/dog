@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws of Hope - Dog Shelter NGO</title>
+    <link rel="stylesheet" href="{%static '/index.css'%}">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🐾 Paws of Hope</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#work">Our Work</a>
+            <a href="{% url 'donate' %}" class="donate-btn">Donate</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Every Paw Deserves Love 🐶</h1>
+            <p>Following the recent Supreme Court verdict, our mission is to protect, shelter, and give hope to every street dog.</p>
+            <a href="{% url 'donate' %}"class="cta-btn">Donate Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>Who We Are</h2>
+        <p>Paws of Hope is a community-driven NGO dedicated to rescuing and rehabilitating street dogs. We work tirelessly to provide shelter, food, medical care, and forever homes for our four-legged friends.</p>
+    </section>
+
+    <!-- OUR WORK -->
+    <section id="work" class="section work">
+        <h2>What We Do</h2>
+        <div class="work-cards">
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.jFnXO7ol-M4Iu68BrwlivAHaHi?pid=Api&P=0&h=220" alt="Rescue" style="height:200px;">
+                <h3>Rescue</h3>
+                <p>We rescue injured, abandoned, and mistreated dogs from the streets.</p>
+            </div>
+            <div class="card">
+                <img src="http://www.streetdogcare.org/wp-content/uploads/2018/12/DSC_0362-1024x738.jpg" alt="Care" style="height:200px;">
+                <h3>Care</h3>
+                <p>We provide medical treatment, nutritious food, and a safe environment.</p>
+            </div>
+            <div class="card">
+                <img src="https://s01.sgp1.digitaloceanspaces.com/large/835187-56269-hofypaimsm-1492698288.jpg" alt="Adoption" style="height:200px;">
+                <h3>Adoption</h3>
+                <p>We help dogs find loving homes through adoption drives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DONATE -->
+    <section id="donate" class="section donate">
+        <h2>Make a Difference</h2>
+        <p>Your contribution helps save lives. Be a hero for those who cannot speak.</p>
+        <a href="https://your-donation-link.com" class="cta-btn big">Donate Now</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Paws of Hope | Compassion for Every Paw 🐾</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Now - Paws of Hope</title>
+    <link rel="stylesheet" href="{%static '/donate.css'%}">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🐾 Paws of Hope</div>
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="#impact">Impact</a>
+            <a href="donate.html" class="donate-btn">Donate</a>
+        </nav>
+    </header>
+
+    <!-- DONATE SECTION -->
+    <section class="donate-page">
+        <h1>Make a Difference Today</h1>
+        <p>Every rupee you give helps save lives — from providing food and medical care to finding loving homes for rescued dogs.</p>
+
+        <div class="donate-container">
+            <!-- QR CODE -->
+            <div class="donate-qr">
+                <h2>Scan to Donate</h2>
+                <img src="https://via.placeholder.com/200x200?text=QR+Code" alt="Donation QR">
+                <p>UPI ID: pawsofhope@upi</p>
+            </div>
+
+            <!-- FORM -->
+            <div class="donate-form">
+                <h2>Donate Online</h2>
+                <form action="https://your-payment-gateway.com" method="POST">
+                    <label>Name:</label>
+                    <input type="text" name="name" placeholder="Your Name" required>
+
+                    <label>Email:</label>
+                    <input type="email" name="email" placeholder="Your Email" required>
+
+                    <label>Amount (₹):</label>
+                    <input type="number" name="amount" placeholder="500" required>
+
+                    <label>Message (optional):</label>
+                    <textarea name="message" placeholder="A note of love for the pups..."></textarea>
+
+                    <button type="submit" class="cta-btn big">Donate Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION -->
+    <section id="impact" class="impact">
+        <h2>Where Your Money Goes</h2>
+        <ul>
+            <li>🩺 Medical care for injured street dogs</li>
+            <li>🍖 Nutritious meals for shelter dogs</li>
+            <li>🏠 Building safe, loving spaces for rescues</li>
+            <li>📢 Awareness campaigns to protect street dogs</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Paws of Hope | Compassion for Every Paw 🐾</p>
+    </footer>
+</body>
+</html>

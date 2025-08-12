@@ -1,0 +1,147 @@
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Baloo 2', cursive;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #ff914d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header nav a {
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+header nav a:hover {
+    color: #ffe27a;
+}
+.donate-btn {
+    background: #ffe27a;
+    color: #ff914d;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://place-puppy.com/800x500') center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero h1 {
+    font-size: 3rem;
+    animation: fadeInDown 1s ease-out;
+}
+.hero p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    max-width: 600px;
+    animation: fadeInUp 1s ease-out;
+}
+.cta-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: #ff914d;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.cta-btn:hover {
+    background: #ff6f3c;
+    transform: scale(1.05);
+}
+.big {
+    font-size: 1.3rem;
+}
+
+/* SECTIONS */
+.section {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+.section h2 {
+    color: #ff914d;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* WORK CARDS */
+.work-cards {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    background: #fff5eb;
+    border-radius: 15px;
+    padding: 1rem;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* DONATE SECTION */
+.donate {
+    background: #ff914d;
+    color: white;
+}
+.donate p {
+    max-width: 500px;
+    margin: 0 auto 1.5rem auto;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
